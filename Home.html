@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<nav id="sidebar">
+    <ul>
+        <li onclick="location.href='Home.html'">Home</li>
+        <li onclick="location.href='Account.html'">Account</li>
+        <li onclick="location.href='Library2.html'">Library</li>
+        <li onclick="location.href='Quiz.html'">Quiz</li>
+        <li onclick="location.href='About us.html'">About Us</li>
+    </ul>
+</nav>
+
+<!-- TOP BAR -->
+<header class="topbar">
+    <div class="topLeft">
+        <div id="menuBtn">&#9776;</div>
+        <a href="Home.html">
+            <img src="logo.png" id="logo">
+        </a>
+    </div>
+    <div class="rightTools"></div>
+</header>
+
+<!-- MAIN CONTENT -->
+<section id="mainContent" class="content">
+
+    <!-- TITLE -->
+    <h1 class="title">PHOTOSYNTHESIS</h1>
+
+   <!-- LESSON SECTION -->
+<section id="lessonBox" class="panelBox lesson-panel">
+
+    <h2 class="sectionHeader">Photosynthesis Process</h2>
+
+    <div class="lesson-grid">
+
+        <!-- LIGHT DEPENDENT -->
+        <div class="lesson-card light">
+            <h3>🌞 Light-Dependent Reactions</h3>
+
+            <p class="lesson-desc">
+                These reactions occur in the <b>thylakoid membrane</b> of the chloroplast
+                and require <b>sunlight</b>.
+            </p>
+
+            <ul class="lesson-list">
+                <li><b>Location:</b> Thylakoid</li>
+                <li><b>Needs:</b> Light, Water (H₂O)</li>
+                <li><b>Produces:</b> ATP, NADPH, Oxygen (O₂)</li>
+            </ul>
+
+            <div class="lesson-flow">
+                Light → Chlorophyll → ATP + NADPH
+            </div>
+        </div>
+
+        <!-- LIGHT INDEPENDENT -->
+        <div class="lesson-card dark">
+            <h3>🌙 Light-Independent Reactions (Calvin Cycle)</h3>
+
+            <p class="lesson-desc">
+                These reactions occur in the <b>stroma</b> and do not require light
+                directly, but they use products from the light reactions.
+            </p>
+
+            <ul class="lesson-list">
+                <li><b>Location:</b> Stroma</li>
+                <li><b>Needs:</b> CO₂, ATP, NADPH</li>
+                <li><b>Produces:</b> Glucose</li>
+            </ul>
+
+            <div class="lesson-flow purple">
+                CO₂ + ATP + NADPH → Glucose
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HELP SECTION -->
+<footer id="helpBox" class="panelBox help-panel">
+    <h2 class="sectionHeader">Need Help?</h2>
+
+    <div class="help-content">
+        <p class="help-text">
+            If you are experiencing difficulties navigating the website,
+            understanding lessons, or accessing quizzes, feel free to reach out.
+        </p>
+
+        <div class="help-grid">
+            <div class="help-card">
+                📘 <b>Library</b>
+                <p>Read structured lessons about photosynthesis.</p>
+            </div>
+
+            <div class="help-card">
+                🧪 <b>Quiz</b>
+                <p>Test your knowledge with pre-tests, post-tests, and activities.</p>
+            </div>
+        </div>
+
+        <!-- EMAIL -->
+        <div class="help-email">
+            <span class="email-icon">✉️</span>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lehavinfoto@gmail.com"
+   target="_blank"
+   class="email-link">
+   lehavinfoto@gmail.com
+</a>
+
+        </div>
+    </div>
+</footer>
+
+
+
+<!-- MODAL -->
+<div id="overlay"></div>
+<div id="formModal" class="modal"></div>
+
+<script src="script.js"></script>
+
+<script>
+function toggleLesson() {
+    document.getElementById("lessonMore").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
